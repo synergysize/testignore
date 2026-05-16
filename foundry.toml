@@ -1,0 +1,19 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.26"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+ffi = false
+bytecode_hash = "none"
+remappings = [
+  "project/=src/project/",
+  "solady/=src/npm/solady@0.1.26/",
+  "@uniswap/v4-core/=src/npm/@uniswap/v4-core@1.0.2/",
+  "@openzeppelin/uniswap-hooks/=src/npm/@openzeppelin/uniswap-hooks@1.1.1/",
+  "@openzeppelin/contracts/=src/npm/@openzeppelin/contracts@5.6.1/",
+]
